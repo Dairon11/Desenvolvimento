@@ -40,6 +40,4 @@ for aluno, dados in alunos.items():
     print(f"Média: {dados['media']:.2f}")
     print(f"Situação: {dados['situacao']}")
 
-def validador_de_senha(valida):
-    print("A senha deve ter  ")
-    print("pelo menos 8 caracteres\n uma letra maiúscula\n uma letra minúscula\n um número\n um caractere especial")
+
